@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-color: #4E5266;
+    padding: 6% 8%;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6vh;
+}
+
+header i {
+    font-size: 1.6em;
+    color: white;
+}
+
+header div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header div h3 {
+    letter-spacing: 2.5px;
+    font-size: 1.3em;
+    vertical-align: middle;
+}
+
+header p {
+    color: white;
+    font-size: 1.2em;
+}
+
+.main-content1 {
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    color: white;
+
+}
+
+.column1 {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.column2 {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+}
+
+.column1 .card {
+    text-align: center;
+    display: flex;
+    height: 50%;
+    flex-direction: column;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    justify-content: center;
+}
+
+button {
+    border: none;
+    padding: 1.7em 3.5em;
+    box-shadow: 0 0 3em 0 rgba(0, 0, 0, 0.1);
+    color: white;
+    font-weight: 600;
+    border-radius: 2.5em;
+    font-size: .8em;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 1.75em;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+p {
+    line-height: 2em;
+    font-size: 18px;
+    font-weight: 100;
+    color: #FFFFFFBF;
+    opacity: .8;
+    text-align: center;
+}
+
+h3 {
+
+    font-weight: 500;
+}
+
+.main-content2 {
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    background-color: white;
+    color: black;
+    flex-direction: column;
+    gap: 100px;
+
+}
+
+.main-content2 .total-content-boxes {
+    display: flex;
+}
+
+.main-content2 .total-content-boxes p {
+    color: #4E5266;
+}
+
+.main-content2 .total-content-boxes i {
+    border: 1px solid #afb0b3;
+    ;
+    border-radius: 50%;
+    padding: 1em;
+    font-size: 1.75em;
+    text-align: center;
+    width: 100px;
+}
+
+.content-box {
+    display: flex;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3em;
+    text-align: center;
+    padding: 1em 4em;
+}
+
+.main-content3 {
+    width: 100%;
+    height: 70vh;
+    gap: 100px;
+    padding: 5% 16%;
+    background-color: #FED586;
+}
+
+.content {
+    height: 100%;
+}
+
+.main-content4 {
+    height: 120vh;
+    background-color: #FFFFFF;
+    padding: 8% 8%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.main-content4 .row1 {
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-content4 .row2 {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 2em 0 rgba(0, 0, 0, 0.1);
+
+
+}
+
+.row2-col1 {
+    display: flex;
+    height: 100%;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.row2-col2 {
+    height: 100%;
+    display: flex;
+}
+
+
+.main-content5 {
+    height: 35vh;
+    background-color: #4CABB1;
+    gap: 50px;
+}
+
+input {
+    height: 50px;
+    border: none;
+    width: 250px;
+    color: black;
+    font-weight: 600;
+    border-radius: 2.5em;
+    font-size: .8em;
+    letter-spacing: 1px;
+    background-color: white;
+    padding-left: 20px;
+    outline: none;
+}
+
+.main-content5 .input-box {
+    background-color: white;
+    height: 50px;
+    border-radius: 2.5em;
+}
+
+footer {
+    background-color: #4E5266;
+    padding: 5% 9%;
+    width: 100%;
+    gap: 40px;
+    height: 55vh;
+    flex-wrap: wrap;
+}
+
+.footer-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.foot-card {
+    border-right: 1px solid #afb0b3;;
+    padding: 3% 6%;
+}
+
+::placeholder {
+    color: #afb0b3;
+}
+
+footer p {
+    color: white;
+}
+
+.address {
+    display: flex;
+}
+
+footer h3 {
+    color: white;
+    padding-bottom: 1em;
+}
+
+.address p {
+    padding-right: 2em;
+}
+
+.address i {
+    padding-right: 1em;
+}
+
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    align-items: center;
+    justify-self: center
+}
+
+.cards .card{
+    width: 467px;
+}
